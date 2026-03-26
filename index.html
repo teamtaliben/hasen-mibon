@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Hasen Mibon</title>
+
+<style>
+body{margin:0;background:black;color:white;text-align:center;font-family:Arial}
+header{padding:20px;font-size:35px;border-bottom:2px solid red}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px;padding:15px}
+.card{position:relative}
+.card img{width:100%;height:300px;object-fit:cover;border-radius:15px}
+.like{position:absolute;bottom:10px;right:15px;font-size:28px;cursor:pointer}
+.liked{color:red}
+</style>
+
+</head>
+<body>
+
+<header>HASEN MIBON 🔥</header>
+
+<audio id="bg-music" loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="gallery">
+
+<div class="card"><img src="img1.jpg"><div class="like" onclick="toggleLike(this)">❤️</div></div>
+<div class="card"><img src="img2.jpg"><div class="like" onclick="toggleLike(this)">❤️</div></div>
+<div class="card"><img src="img3.jpg"><div class="like" onclick="toggleLike(this)">❤️</div></div>
+<div class="card"><img src="img4.jpg"><div class="like" onclick="toggleLike(this)">❤️</div></div>
+<div class="card"><img src="img5.jpg"><div class="like" onclick="toggleLike(this)">❤️</div></div>
+<div class="card"><img src="img6.jpg"><div class="like" onclick="toggleLike(this)">❤️</div></div>
+
+</div>
+
+<script>
+function toggleLike(el){el.classList.toggle("liked")}
+let played=false;
+document.body.addEventListener("click",function(){
+if(!played){
+document.getElementById("bg-music").play();
+played=true;
+}
+});
+</script>
+
+</body>
+</html>
+first commit
